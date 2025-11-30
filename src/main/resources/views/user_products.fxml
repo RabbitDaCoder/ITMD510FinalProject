@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.geometry.*?>
+
+<VBox xmlns="http://javafx.com/javafx/8"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.shop.controllers.UserProductController"
+      spacing="20" style="-fx-padding: 30;">
+
+    <HBox spacing="15" alignment="CENTER_LEFT">
+        <Button text="Back" onAction="#goBack"/>
+        <Label text="Available Products" style="-fx-font-size: 24px; -fx-text-fill: #374151;"/>
+    </HBox>
+
+    <TableView fx:id="table" prefHeight="400">
+        <columns>
+            <TableColumn fx:id="colId" text="ID" prefWidth="60"/>
+            <TableColumn fx:id="colName" text="Name" prefWidth="180"/>
+            <TableColumn fx:id="colPrice" text="Price" prefWidth="120"/>
+            <TableColumn fx:id="colQty" text="Quantity" prefWidth="120"/>
+        </columns>
+    </TableView>
+
+    <HBox spacing="10">
+        <TextField fx:id="qtyField" promptText="Enter qty" prefWidth="120"/>
+        <Button text="Buy" onAction="#buyProduct"/>
+    </HBox>
+
+    <Label fx:id="errorLabel" textFill="red"/>
+
+</VBox>

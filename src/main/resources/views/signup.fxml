@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+
+<StackPane xmlns="http://javafx.com/javafx/8"
+           xmlns:fx="http://javafx.com/fxml/1"
+           fx:controller="com.shop.controllers.SignupController"
+           styleClass="root-pane">
+
+    <children>
+        <VBox spacing="20" alignment="CENTER" styleClass="auth-card">
+
+            <Label text="Create Your Account" styleClass="title"/>
+
+            <TextField fx:id="usernameField"
+                       promptText="Username"
+                       styleClass="input"/>
+
+            <PasswordField fx:id="passwordField"
+                           promptText="Password"
+                           styleClass="input"/>
+
+            <PasswordField fx:id="confirmPasswordField"
+                           promptText="Confirm Password"
+                           styleClass="input"/>
+
+            <Button text="Register"
+                    onAction="#handleRegister"
+                    styleClass="primary-btn"/>
+
+            <Hyperlink text="Already have an account? Login"
+                       onAction="#goToLogin"/>
+
+            <Label fx:id="errorLabel" styleClass="error"/>
+        </VBox>
+    </children>
+
+</StackPane>

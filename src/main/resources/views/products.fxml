@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.geometry.*?>
+
+<VBox xmlns="http://javafx.com/javafx/8"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.shop.controllers.ProductController"
+      spacing="20" style="-fx-padding: 30;">
+
+    <!-- Back Button -->
+    <HBox spacing="10" alignment="CENTER_LEFT">
+        <Button text="Back" onAction="#goBack"/>
+        <Label text="Product List" style="-fx-font-size: 24px; -fx-text-fill: #374151;" />
+    </HBox>
+
+    <!-- Toolbar for CRUD actions -->
+    <HBox spacing="10">
+        <Button text="Add Product" onAction="#openAddProduct"/>
+        <Button text="Edit Selected" onAction="#openEditProduct"/>
+        <Button text="Delete Selected" onAction="#deleteSelectedProduct"/>
+    </HBox>
+
+    <TableView fx:id="productTable" prefHeight="400">
+        <columns>
+            <TableColumn fx:id="colId" text="ID" prefWidth="60"/>
+            <TableColumn fx:id="colName" text="Name" prefWidth="180"/>
+            <TableColumn fx:id="colPrice" text="Price" prefWidth="120"/>
+            <TableColumn fx:id="colQuantity" text="Quantity" prefWidth="120"/>
+        </columns>
+    </TableView>
+
+</VBox>

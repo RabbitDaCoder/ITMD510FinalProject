@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+
+<VBox xmlns="http://javafx.com/javafx/8"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.shop.controllers.EditUserController"
+      spacing="12" style="-fx-padding: 20;">
+
+    <Label text="Edit User" style="-fx-font-size: 18px; -fx-text-fill: #374151;"/>
+
+    <TextField fx:id="usernameField" promptText="Username"/>
+    <PasswordField fx:id="passwordField" promptText="New Password (leave blank to keep)"/>
+
+    <HBox spacing="8" alignment="CENTER_LEFT">
+        <Label text="Role:"/>
+        <ChoiceBox fx:id="roleChoice"/>
+    </HBox>
+
+    <Label fx:id="errorLabel" textFill="red"/>
+
+    <HBox spacing="10">
+        <Button text="Cancel" onAction="#cancel"/>
+        <Button text="Save" onAction="#saveUser"/>
+    </HBox>
+
+</VBox>

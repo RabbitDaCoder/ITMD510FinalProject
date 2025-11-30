@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx/8"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.shop.controllers.UserDashboardController">
+
+    <!-- SIDEBAR -->
+    <left>
+        <VBox spacing="25" prefWidth="230" style="-fx-background-color: #2563eb; -fx-padding: 30;">
+            <Label text="USER PANEL" style="-fx-font-size: 22px; -fx-text-fill: white; -fx-font-weight: bold;"/>
+
+            <Button text="Products" onAction="#goToProducts" styleClass="sidebar-btn"/>
+            <Button text="My Transactions" onAction="#goToTransactions" styleClass="sidebar-btn"/>
+
+            <Pane VBox.vgrow="ALWAYS"/>
+            <Button text="Logout" onAction="#logout" styleClass="logout-btn"/>
+        </VBox>
+    </left>
+
+    <!-- HEADER -->
+    <top>
+        <HBox spacing="15" alignment="CENTER_LEFT" style="-fx-background-color: #1e40af; -fx-padding: 20;">
+            <Label text="Welcome, User" style="-fx-font-size: 20px; -fx-text-fill: white;"/>
+        </HBox>
+    </top>
+
+    <!-- MAIN CONTENT -->
+    <center>
+        <VBox spacing="30" alignment="TOP_CENTER" style="-fx-padding: 40;">
+            <Label text="Your Dashboard" style="-fx-font-size: 28px; -fx-text-fill: #374151;"/>
+
+            <HBox spacing="30" alignment="CENTER">
+                <!-- Products Card -->
+                <VBox styleClass="card">
+                    <Label text="Available Products" styleClass="card-title"/>
+                    <Label fx:id="productCount" text="0" styleClass="card-value"/>
+                </VBox>
+
+                <!-- Purchases Card -->
+                <VBox styleClass="card">
+                    <Label text="My Purchases" styleClass="card-title"/>
+                    <Label fx:id="transactionCount" text="0" styleClass="card-value"/>
+                </VBox>
+            </HBox>
+        </VBox>
+    </center>
+
+</BorderPane>

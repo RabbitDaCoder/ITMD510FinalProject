@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+
+<VBox spacing="20" xmlns="http://javafx.com/javafx/8"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.shop.controllers.UsersController"
+      style="-fx-padding: 30;">
+
+    <HBox spacing="10" alignment="CENTER_LEFT">
+        <Button text="Back" onAction="#goBack"/>
+        <Label text="Users" style="-fx-font-size: 24px; -fx-text-fill: #374151;" />
+    </HBox>
+
+    <!-- Toolbar for CRUD actions -->
+    <HBox spacing="10">
+        <Button text="Add User" onAction="#openAddUser"/>
+        <Button text="Edit Selected" onAction="#openEditUser"/>
+        <Button text="Delete Selected" onAction="#deleteSelectedUser"/>
+    </HBox>
+
+    <TableView fx:id="usersTable" prefHeight="400">
+        <columns>
+            <TableColumn fx:id="colId" text="ID" prefWidth="60"/>
+            <TableColumn fx:id="colUsername" text="Username" prefWidth="200"/>
+            <TableColumn fx:id="colRole" text="Role" prefWidth="120"/>
+        </columns>
+    </TableView>
+
+</VBox>
